@@ -20,6 +20,7 @@
     .head { display: flex; gap: 16px; align-items: center; }
     .avatar { width: 72px; height: 72px; border-radius: 50%; border: 3px solid var(--gold); display: grid; place-items: center; font-size: 36px; color: var(--gold); background: var(--bg-2); flex: none; }
     .tiles4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .tiles-cash { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
     @media (max-width: 600px) { .tiles4 { grid-template-columns: repeat(2, 1fr); } }
     .tile .v { font-size: 28px; }
     .kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0; }
