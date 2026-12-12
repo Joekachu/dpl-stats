@@ -181,6 +181,7 @@
           <div class="gold" style="font-weight:700">${cs ? `${cs.tied ? "T" : "#"}${cs.rank} in ${esc(cs.season_name)} · ${cs.points} pts` : ""}</div></div></div>
         <div class="tiles4">${tile("Games", p.games_played)}${tile("Wins", p.first_places)}${tile("Knockouts", p.knockouts)}${tile("Avg Finish", p.avg_finish ?? "–")}</div>
         <div class="tiles4">${tile("ITM Finishes", p.itm_finishes)}${tile("Current ITM Streak", p.current_itm_streak)}${tile("Longest ITM Streak", p.longest_itm_streak)}${tile("Most KOs in a Game", p.most_knockouts_in_game)}</div>
+        ${((c) => c ? `<div><h3 style="margin:14px 0 6px">Cash Game</h3><div class="tiles-cash">${tile("Cash Game Easy Prizes Won", c.easy)}${tile("Cash Game Medium Prizes Won", c.medium)}${tile("Cash Game Hard Prizes Won", c.hard)}${tile("Cash Game Impossible Challenges Won", c.impossible)}${tile("Cash Game Best Hand Prizes Won", c.best_hand)}</div></div>` : "")(p.cash)}
         ${w ? `<dl class="kv"><dt>Winnings: league</dt><dd>${money(w.official_cents)}</dd><dt>Winnings: casual</dt><dd>${money(w.casual_cents)}</dd>
           ${w.historical_cents ? `<dt>Winnings: historical</dt><dd>${money(w.historical_cents)}</dd>` : ""}<dt>Total</dt><dd>${money(w.total_cents)}</dd></dl>` : ""}
         <dl class="kv"><dt>Rebuys</dt><dd>${p.rebuys}</dd></dl>
